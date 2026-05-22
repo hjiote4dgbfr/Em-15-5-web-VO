@@ -1,11 +1,11 @@
 import './style.css';
 
-export type RedLine = {
+export type RedLine1 = {
     name: string;
     href: string;
 };
 
-const RedLine = (props: RedLine) =>{
+const RedLine = (props: RedLine1) =>{
   return (
     <div className="thin-red-line">
       <p>{props.name}</p>

@@ -19,17 +19,7 @@
     "noUnusedLocals": true,
     "noUnusedParameters": true,
     "erasableSyntaxOnly": true,
-    "noFallthroughCasesInSwitch": true,
-
-      /*path*/
-     "paths": {      
-      "@/*": ["./src/*"],
-      "@features/*": ["./src/features/*"],
-      "@shared/*": ["./src/shared/*"],
-      "@pages/*": ["./src/pages/*"],
-      "@types/*":["./src/types/*"],
-      "@components/*":["./src/components/*"]
-    }
+    "noFallthroughCasesInSwitch": true
 },
 "include": ["src"]
 

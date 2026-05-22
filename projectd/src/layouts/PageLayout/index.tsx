@@ -1,4 +1,4 @@
-import RedLine from "../../components/RedLine";
+import RedLine from "../../shared/components/RedLine";
 import type { BasePageLayoutType } from "../BasePageLayout";
 import BasePageLayout from "../BasePageLayout";
 
